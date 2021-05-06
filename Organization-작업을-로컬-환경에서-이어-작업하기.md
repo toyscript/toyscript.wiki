@@ -1,4 +1,9 @@
 # 순서  
+  1. [Fork *](#1-Fork-*)
+  2. Git Clone *
+  3. Organization 원격 저장소 추가 *
+  4. Organization 저장소 브랜치와 동기화
+  5. 새 브랜치 생성
 
 > `*` 표시가 있는 경우 최초 한 번만 진행하면 된다.
 
