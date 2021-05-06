@@ -2,7 +2,7 @@
   1. Fork *
   2. Git Clone *
   3. Organization 원격 저장소 추가 *
-  4. Organization 저장소 브랜치와 동기화
+  4. Organization 원격 저장소 브랜치와 동기화
   5. 새 브랜치 생성
 
 > `*` 표시가 있는 경우 최초 한 번만 진행하면 된다.
@@ -48,7 +48,7 @@
    아래는 브랜치 이름 없이 `git fetch upstream` 명령어를 실행하여 여러 브랜치가 함께 나타나고 있다.
 ![](https://images.velog.io/images/bky373/post/3aab1b9b-9e47-435c-9367-c980b1c50666/image.png)
 
-## 4. Organization 저장소 브랜치와 동기화
+## 4. Organization 원격 저장소 브랜치와 동기화
 -  현재 상태는 Organization 저장소의 브랜치를 가져오기만 한 상태로, 
       아직 로컬 저장소에 최신 코드가 반영된 것은 아니다.
     
