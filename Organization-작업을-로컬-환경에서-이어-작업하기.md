@@ -1,5 +1,5 @@
 # 순서  
-  1. [Fork *](#1-Fork-*)
+  1. Fork *
   2. Git Clone *
   3. Organization 원격 저장소 추가 *
   4. Organization 저장소 브랜치와 동기화
